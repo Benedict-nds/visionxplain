@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Benign_tumors/keloids-36.jpeg",
+  "true_label": 2,
+  "predicted_label": 6,
+  "confidence": 0.5995564460754395,
+  "methods": [
+    "attention"
+  ]
+}

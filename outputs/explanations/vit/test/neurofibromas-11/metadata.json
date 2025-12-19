@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Benign_tumors/neurofibromas-11.jpeg",
+  "true_label": 2,
+  "predicted_label": 10,
+  "confidence": 0.39000025391578674,
+  "methods": [
+    "attention"
+  ]
+}

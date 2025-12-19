@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Sun_Sunlight_Damage/lentigo-adults-45.jpeg",
+  "true_label": 15,
+  "predicted_label": 10,
+  "confidence": 0.9999219179153442,
+  "methods": [
+    "attention"
+  ]
+}

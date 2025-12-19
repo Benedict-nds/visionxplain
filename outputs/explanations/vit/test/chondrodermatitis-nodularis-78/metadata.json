@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Benign_tumors/chondrodermatitis-nodularis-78.jpeg",
+  "true_label": 2,
+  "predicted_label": 11,
+  "confidence": 0.9482399821281433,
+  "methods": [
+    "attention"
+  ]
+}

@@ -1,0 +1,5 @@
+Model,Validation_Accuracy,Test_Accuracy,Accuracy_Gap,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1,Best_Epoch,Total_Epochs,Overfitting_Severity
+Hybrid,96.58,76.39,-20.19,73.63,73.23,73.20,76.37,39,40,High
+CNN,96.10,75.55,-20.55,73.93,72.44,72.98,75.47,37,38,High
+ViT,64.72,61.97,-2.75,59.90,58.39,58.85,61.79,35,36,Low
+

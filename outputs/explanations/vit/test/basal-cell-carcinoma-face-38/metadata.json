@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/SkinCancer/basal-cell-carcinoma-face-38.jpeg",
+  "true_label": 14,
+  "predicted_label": 14,
+  "confidence": 0.9790347814559937,
+  "methods": [
+    "attention"
+  ]
+}

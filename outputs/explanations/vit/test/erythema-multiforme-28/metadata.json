@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vasculitis/erythema-multiforme-28.jpeg",
+  "true_label": 19,
+  "predicted_label": 19,
+  "confidence": 0.38249391317367554,
+  "methods": [
+    "attention"
+  ]
+}

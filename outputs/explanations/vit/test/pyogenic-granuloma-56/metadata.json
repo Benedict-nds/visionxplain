@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vascular_Tumors/pyogenic-granuloma-56.jpeg",
+  "true_label": 18,
+  "predicted_label": 18,
+  "confidence": 0.9993786811828613,
+  "methods": [
+    "attention"
+  ]
+}

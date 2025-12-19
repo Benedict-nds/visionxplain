@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Eczema/05Atopic020203.jpeg",
+  "true_label": 6,
+  "predicted_label": 6,
+  "confidence": 0.9950575828552246,
+  "methods": [
+    "attention"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Seborrh_Keratoses/seborrheic-keratoses-ruff-190.jpeg",
+  "true_label": 13,
+  "predicted_label": 2,
+  "confidence": 0.7673401832580566,
+  "methods": [
+    "attention"
+  ]
+}

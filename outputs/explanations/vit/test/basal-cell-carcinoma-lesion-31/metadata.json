@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/SkinCancer/basal-cell-carcinoma-lesion-31.jpeg",
+  "true_label": 14,
+  "predicted_label": 2,
+  "confidence": 0.7299438714981079,
+  "methods": [
+    "attention"
+  ]
+}

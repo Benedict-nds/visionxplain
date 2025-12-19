@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Candidiasis/candidiasis-large-skin-folds-86.jpeg",
+  "true_label": 4,
+  "predicted_label": 4,
+  "confidence": 0.9994502663612366,
+  "methods": [
+    "attention"
+  ]
+}

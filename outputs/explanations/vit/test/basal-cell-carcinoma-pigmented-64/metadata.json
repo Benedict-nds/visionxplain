@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/SkinCancer/basal-cell-carcinoma-pigmented-64.jpeg",
+  "true_label": 14,
+  "predicted_label": 14,
+  "confidence": 0.9869241118431091,
+  "methods": [
+    "attention"
+  ]
+}

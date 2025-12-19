@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Psoriasis/Psoriasis-Chronic-Plaque-130.jpeg",
+  "true_label": 11,
+  "predicted_label": 2,
+  "confidence": 0.48419496417045593,
+  "methods": [
+    "attention"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/DrugEruption/stock-photo-skin-rash-on-right-leg-598731464.jpeg",
+  "true_label": 5,
+  "predicted_label": 7,
+  "confidence": 0.8808076977729797,
+  "methods": [
+    "attention"
+  ]
+}

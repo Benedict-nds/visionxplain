@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Warts/warts-digitate-23.jpeg",
+  "true_label": 21,
+  "predicted_label": 21,
+  "confidence": 0.9384555220603943,
+  "methods": [
+    "attention"
+  ]
+}

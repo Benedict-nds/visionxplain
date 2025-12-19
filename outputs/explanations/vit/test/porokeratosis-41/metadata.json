@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Benign_tumors/porokeratosis-41.jpeg",
+  "true_label": 2,
+  "predicted_label": 2,
+  "confidence": 0.9702567458152771,
+  "methods": [
+    "attention"
+  ]
+}

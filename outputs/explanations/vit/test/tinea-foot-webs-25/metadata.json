@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Tinea/tinea-foot-webs-25.jpeg",
+  "true_label": 16,
+  "predicted_label": 16,
+  "confidence": 0.9999990463256836,
+  "methods": [
+    "attention"
+  ]
+}

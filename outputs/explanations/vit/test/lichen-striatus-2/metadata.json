@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Benign_tumors/lichen-striatus-2.jpeg",
+  "true_label": 2,
+  "predicted_label": 8,
+  "confidence": 0.9936769604682922,
+  "methods": [
+    "attention"
+  ]
+}

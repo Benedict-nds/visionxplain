@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/DrugEruption/fixed-drug-eruption-2.jpeg",
+  "true_label": 5,
+  "predicted_label": 7,
+  "confidence": 0.7050084471702576,
+  "methods": [
+    "attention"
+  ]
+}

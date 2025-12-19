@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Eczema/eczema-foot-48.jpeg",
+  "true_label": 6,
+  "predicted_label": 6,
+  "confidence": 0.9438679814338684,
+  "methods": [
+    "attention"
+  ]
+}

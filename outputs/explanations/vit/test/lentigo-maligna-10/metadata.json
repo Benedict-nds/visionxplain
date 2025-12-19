@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Moles/lentigo-maligna-10.jpeg",
+  "true_label": 10,
+  "predicted_label": 15,
+  "confidence": 0.8534570336341858,
+  "methods": [
+    "attention"
+  ]
+}

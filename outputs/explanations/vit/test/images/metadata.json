@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Bullous/images.jpeg",
+  "true_label": 3,
+  "predicted_label": 3,
+  "confidence": 0.9995286464691162,
+  "methods": [
+    "attention"
+  ]
+}

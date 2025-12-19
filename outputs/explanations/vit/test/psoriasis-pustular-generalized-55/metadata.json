@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Psoriasis/psoriasis-pustular-generalized-55.jpeg",
+  "true_label": 11,
+  "predicted_label": 8,
+  "confidence": 0.24054716527462006,
+  "methods": [
+    "attention"
+  ]
+}

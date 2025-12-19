@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Acne/acne-cystic-96.jpeg",
+  "true_label": 0,
+  "predicted_label": 0,
+  "confidence": 0.8150031566619873,
+  "methods": [
+    "attention"
+  ]
+}

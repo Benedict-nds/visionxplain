@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Benign_tumors/epidermal-cyst-114.jpeg",
+  "true_label": 2,
+  "predicted_label": 2,
+  "confidence": 0.781438410282135,
+  "methods": [
+    "attention"
+  ]
+}

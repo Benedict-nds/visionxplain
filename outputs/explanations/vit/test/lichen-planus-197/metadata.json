@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Lichen/lichen-planus-197.jpeg",
+  "true_label": 8,
+  "predicted_label": 2,
+  "confidence": 0.602333128452301,
+  "methods": [
+    "attention"
+  ]
+}

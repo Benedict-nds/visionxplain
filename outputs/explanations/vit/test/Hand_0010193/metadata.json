@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Unknown_Normal/Hand_0010193.jpeg",
+  "true_label": 17,
+  "predicted_label": 17,
+  "confidence": 0.9999994039535522,
+  "methods": [
+    "attention"
+  ]
+}

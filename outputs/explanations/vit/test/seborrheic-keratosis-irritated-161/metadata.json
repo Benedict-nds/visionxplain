@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Seborrh_Keratoses/seborrheic-keratosis-irritated-161.jpeg",
+  "true_label": 13,
+  "predicted_label": 13,
+  "confidence": 0.45387816429138184,
+  "methods": [
+    "attention"
+  ]
+}

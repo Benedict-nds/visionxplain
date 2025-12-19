@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Lichen/Lichen-Sclerosus-Skin-121.jpeg",
+  "true_label": 8,
+  "predicted_label": 11,
+  "confidence": 0.8586350083351135,
+  "methods": [
+    "attention"
+  ]
+}

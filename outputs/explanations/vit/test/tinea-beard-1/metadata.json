@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Tinea/tinea-beard-1.jpeg",
+  "true_label": 16,
+  "predicted_label": 16,
+  "confidence": 0.9237280488014221,
+  "methods": [
+    "attention"
+  ]
+}

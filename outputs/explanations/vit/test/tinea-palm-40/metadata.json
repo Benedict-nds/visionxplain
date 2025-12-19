@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Tinea/tinea-palm-40.jpeg",
+  "true_label": 16,
+  "predicted_label": 16,
+  "confidence": 0.7601619958877563,
+  "methods": [
+    "attention"
+  ]
+}

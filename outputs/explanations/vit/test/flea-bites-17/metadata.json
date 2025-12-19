@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Infestations_Bites/flea-bites-17.jpeg",
+  "true_label": 7,
+  "predicted_label": 7,
+  "confidence": 0.9553257822990417,
+  "methods": [
+    "attention"
+  ]
+}

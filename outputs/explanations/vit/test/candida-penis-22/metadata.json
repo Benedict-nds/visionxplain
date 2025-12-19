@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Candidiasis/candida-penis-22.jpeg",
+  "true_label": 4,
+  "predicted_label": 4,
+  "confidence": 0.9904822111129761,
+  "methods": [
+    "attention"
+  ]
+}

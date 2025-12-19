@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Benign_tumors/dermatofibroma-91.jpeg",
+  "true_label": 2,
+  "predicted_label": 2,
+  "confidence": 0.9934706687927246,
+  "methods": [
+    "attention"
+  ]
+}

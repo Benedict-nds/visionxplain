@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Bullous/bullous-pemphigoid-21.jpeg",
+  "true_label": 3,
+  "predicted_label": 11,
+  "confidence": 0.5764986872673035,
+  "methods": [
+    "attention"
+  ]
+}

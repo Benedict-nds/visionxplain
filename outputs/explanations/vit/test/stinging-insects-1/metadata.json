@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Infestations_Bites/stinging-insects-1.jpeg",
+  "true_label": 7,
+  "predicted_label": 16,
+  "confidence": 0.9754084348678589,
+  "methods": [
+    "attention"
+  ]
+}

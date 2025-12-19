@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/SkinCancer/basal-cell-carcinoma-superficial-23.jpeg",
+  "true_label": 14,
+  "predicted_label": 14,
+  "confidence": 0.9855836629867554,
+  "methods": [
+    "attention"
+  ]
+}

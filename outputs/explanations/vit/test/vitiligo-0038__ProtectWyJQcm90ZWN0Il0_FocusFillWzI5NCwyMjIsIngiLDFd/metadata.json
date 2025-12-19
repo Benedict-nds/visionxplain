@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vitiligo/vitiligo-0038__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg",
+  "true_label": 20,
+  "predicted_label": 20,
+  "confidence": 0.998394787311554,
+  "methods": [
+    "attention"
+  ]
+}

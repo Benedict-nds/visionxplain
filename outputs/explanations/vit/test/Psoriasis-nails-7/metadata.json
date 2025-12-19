@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Psoriasis/Psoriasis-nails-7.jpeg",
+  "true_label": 11,
+  "predicted_label": 6,
+  "confidence": 0.8922971487045288,
+  "methods": [
+    "attention"
+  ]
+}

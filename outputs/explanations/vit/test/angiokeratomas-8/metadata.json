@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vascular_Tumors/angiokeratomas-8.jpeg",
+  "true_label": 18,
+  "predicted_label": 18,
+  "confidence": 0.6973091959953308,
+  "methods": [
+    "attention"
+  ]
+}

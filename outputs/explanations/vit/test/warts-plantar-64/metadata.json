@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Warts/warts-plantar-64.jpeg",
+  "true_label": 21,
+  "predicted_label": 21,
+  "confidence": 0.945418655872345,
+  "methods": [
+    "attention"
+  ]
+}

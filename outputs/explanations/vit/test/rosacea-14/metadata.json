@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Rosacea/rosacea-14.jpeg",
+  "true_label": 12,
+  "predicted_label": 12,
+  "confidence": 0.9744301438331604,
+  "methods": [
+    "attention"
+  ]
+}

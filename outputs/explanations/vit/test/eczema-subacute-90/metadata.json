@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Eczema/eczema-subacute-90.jpeg",
+  "true_label": 6,
+  "predicted_label": 6,
+  "confidence": 0.999976396560669,
+  "methods": [
+    "attention"
+  ]
+}

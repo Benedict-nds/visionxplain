@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/DrugEruption/drug-eruptions-31.jpeg",
+  "true_label": 5,
+  "predicted_label": 5,
+  "confidence": 0.9969078898429871,
+  "methods": [
+    "attention"
+  ]
+}

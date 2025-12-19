@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Tinea/tinea-primary-lesion-53.jpeg",
+  "true_label": 16,
+  "predicted_label": 2,
+  "confidence": 0.6673505902290344,
+  "methods": [
+    "attention"
+  ]
+}

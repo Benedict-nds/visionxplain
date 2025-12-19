@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Eczema/eczema-fingertips-41.jpeg",
+  "true_label": 6,
+  "predicted_label": 18,
+  "confidence": 0.7108955383300781,
+  "methods": [
+    "attention"
+  ]
+}

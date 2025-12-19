@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vascular_Tumors/venous-malformations-50.jpeg",
+  "true_label": 18,
+  "predicted_label": 18,
+  "confidence": 0.9622682332992554,
+  "methods": [
+    "attention"
+  ]
+}

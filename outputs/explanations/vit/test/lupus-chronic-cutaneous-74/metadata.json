@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Lupus/lupus-chronic-cutaneous-74.jpeg",
+  "true_label": 9,
+  "predicted_label": 9,
+  "confidence": 0.999969482421875,
+  "methods": [
+    "attention"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Warts/warts-common-4.jpeg",
+  "true_label": 21,
+  "predicted_label": 2,
+  "confidence": 0.6605954170227051,
+  "methods": [
+    "attention"
+  ]
+}

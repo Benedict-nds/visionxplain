@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Acne/acne-face-3-23__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg",
+  "true_label": 0,
+  "predicted_label": 0,
+  "confidence": 0.9205631613731384,
+  "methods": [
+    "attention"
+  ]
+}

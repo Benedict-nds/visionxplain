@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vascular_Tumors/hemangioma-49.jpeg",
+  "true_label": 18,
+  "predicted_label": 7,
+  "confidence": 0.8591193556785583,
+  "methods": [
+    "attention"
+  ]
+}

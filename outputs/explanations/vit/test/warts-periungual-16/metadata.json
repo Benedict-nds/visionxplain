@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Warts/warts-periungual-16.jpeg",
+  "true_label": 21,
+  "predicted_label": 21,
+  "confidence": 0.919609010219574,
+  "methods": [
+    "attention"
+  ]
+}

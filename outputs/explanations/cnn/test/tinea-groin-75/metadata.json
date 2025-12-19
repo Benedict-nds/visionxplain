@@ -1,0 +1,11 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Tinea/tinea-groin-75.jpeg",
+  "true_label": 16,
+  "predicted_label": 4,
+  "confidence": 0.9999617338180542,
+  "methods": [
+    "gradcam++",
+    "lime",
+    "shap"
+  ]
+}

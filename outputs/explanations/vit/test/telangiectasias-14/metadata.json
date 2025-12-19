@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vascular_Tumors/telangiectasias-14.jpeg",
+  "true_label": 18,
+  "predicted_label": 0,
+  "confidence": 0.7211548089981079,
+  "methods": [
+    "attention"
+  ]
+}

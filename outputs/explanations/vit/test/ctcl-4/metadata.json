@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/SkinCancer/ctcl-4.jpeg",
+  "true_label": 14,
+  "predicted_label": 1,
+  "confidence": 0.8877440690994263,
+  "methods": [
+    "attention"
+  ]
+}

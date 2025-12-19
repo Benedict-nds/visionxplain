@@ -1,0 +1,9 @@
+{
+  "image_path": "data/processed/SkinDisease/test/Vitiligo/images224.jpeg",
+  "true_label": 20,
+  "predicted_label": 20,
+  "confidence": 0.9958488941192627,
+  "methods": [
+    "attention"
+  ]
+}
