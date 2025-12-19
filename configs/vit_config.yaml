@@ -1,0 +1,58 @@
+# VisionXplain Vision Transformer Configuration
+
+project_name: "visionxplain"
+experiment_name: "vit"
+seed: 42
+
+# Dataset Configuration
+dataset:
+  name: "SkinDisease"
+  data_dir: "data/processed"  # Use processed data
+  processed_dir: "data/processed"
+  split_seed: 42
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  image_size: 224
+  num_classes: 22  # 22 skin disease classes
+
+# Vision Transformer Configuration
+model:
+  architecture: "vit_base"  # vit_base or vit_large
+  patch_size: 16
+  num_layers: 12
+  num_heads: 12
+  hidden_dim: 768
+  mlp_dim: 3072
+  dropout: 0.3  # Increased from 0.1 to reduce overfitting
+  pretrained: true  # Pre-trained on ImageNet if available
+
+# Training Configuration
+training:
+  batch_size: 32  # Can use larger batch with MPS/GPU
+  num_epochs: 50  # Reduced from 100 - early stopping will handle convergence
+  learning_rate: 5e-5  # Reduced from 1e-4 for more stable training
+  weight_decay: 1e-3  # Increased from 1e-4 for stronger regularization
+  optimizer: "adamw"
+  scheduler: "cosine"
+  warmup_epochs: 3  # Reduced from 5
+  early_stopping:
+    patience: 5  # Reduced from 10 - stop sooner if not improving
+    monitor: "val_accuracy"
+
+# Data Augmentation
+augmentation:
+  train:
+    random_crop: true
+    horizontal_flip: true
+    color_jitter: 0.3  # Increased from 0.2 for more augmentation
+    rotation: 15  # Increased from 10 for more augmentation
+  val:
+    center_crop: true
+
+# Explainability Configuration
+explainability:
+  methods: ["gradcam++", "lime", "shap"]
+  save_explanations: true
+  explanation_dir: "outputs/explanations"
+

@@ -1,0 +1,56 @@
+# VisionXplain CNN Baseline Configuration
+
+project_name: "visionxplain"
+experiment_name: "cnn_resnet50"
+seed: 42
+
+# Dataset Configuration
+dataset:
+  name: "SkinDisease"
+  data_dir: "data/processed"
+  processed_dir: "data/processed"
+  split_seed: 42
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  image_size: 224
+  num_classes: 22  # 22 skin disease classes
+
+# CNN Configuration
+model:
+  architecture: "resnet50"  # resnet18, resnet34, resnet50, resnet101, resnet152
+  pretrained: true
+  freeze_backbone: false
+  num_classes: 22
+
+# Training Configuration (same conditions for all models)
+training:
+  batch_size: 32
+  num_epochs: 50
+  learning_rate: 5e-5
+  weight_decay: 1e-3
+  optimizer: "adamw"
+  scheduler: "cosine"
+  warmup_epochs: 3
+  early_stopping:
+    patience: 5
+    monitor: "val_accuracy"
+
+# Data Augmentation (same for all models)
+augmentation:
+  train:
+    random_crop: true
+    horizontal_flip: true
+    color_jitter: 0.3
+    rotation: 15
+  val:
+    center_crop: true
+
+# Explainability Configuration
+explainability:
+  methods: ["gradcam++", "lime", "shap"]
+  save_explanations: true
+  explanation_dir: "outputs/explanations"
+
+
+
